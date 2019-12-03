@@ -1,3 +1,14 @@
+Deployment
+
+***
+
+If a new version of the JS is ready to be deployed the following steps must be taken:
+*Log in to the server. 
+*Upload the new JS to the server.
+*Use **!partyexport** in Discord to save the latest check-in info to file.
+*Stop the currently running JS (command: forever list, forever stop #)
+*Start the new JS up (forever start partybot.js)
+
 PartyBot Commands
 
 ***
